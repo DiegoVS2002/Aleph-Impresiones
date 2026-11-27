@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Aleph Soluciones Gráficas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrap bar">
+            <a class="brand" href="#inicio">
+                <img class="aleph-logo" width="472" height="162" alt="Aleph Soluciones Gráficas"
+                    src="img/logo-aleph.png">
+            </a>
+
+            <button type="button" class="menu" aria-expanded="false" aria-controls="nav">
+                Menú
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#clientes">Clientes</a>
+                <a href="#maquinas">Maquinaria</a>
+                <a class="button contact-button" href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="eyebrow">Bienvenidos a Aleph</p>
+                    <h1>Impresión gráfica y data variable</h1>
+                    <p>
+                        Conoce nuestras soluciones para libros, revistas, tarjetas y documentos
+                        personalizados como recibos y estados de cuenta.
+                    </p>
+                    <div class="actions">
+                        <a href="#servicios" class="button">Ver servicios</a>
+                        <a href="#nosotros" class="button alt">Conocer Aleph</a>
+                    </div>
+                </div>
+
+                <fieldset class="document-demo">
+                    <legend>Documentos personalizados</legend>
+
+                    <div class="document-demo__switch">
+                        <input type="radio" name="documento-portada" id="demo-recibo" aria-controls="vista-recibo"
+                            checked>
+                        <label for="demo-recibo">Recibo</label>
+
+                        <input type="radio" name="documento-portada" id="demo-estado" aria-controls="vista-estado">
+                        <label for="demo-estado">Estado de cuenta</label>
+                    </div>
+
+                    <article class="document-demo__paper" id="vista-recibo">
+                        <header class="document-demo__header">
+                            <h2>Recibo de servicio</h2>
+                            <span>Datos ficticios</span>
+                        </header>
+
+                        <dl>
+                            <div>
+                                <dt>Destinataria</dt>
+                                <dd>María Torres</dd>
+                            </div>
+                            <div>
+                                <dt>N.º de recibo</dt>
+                                <dd>000184</dd>
+                            </div>
+                            <div>
+                                <dt>Periodo</dt>
+                                <dd>Noviembre 2026</dd>
+                            </div>
+                        </dl>
+
+                        <p class="document-demo__total">
+                            <span>Total a pagar</span>
+                            <strong>S/ 84.50</strong>
+                        </p>
+                    </article>
+
+                    <article class="document-demo__paper" id="vista-estado">
+                        <header class="document-demo__header">
+                            <h2>Estado de cuenta</h2>
+                            <span>Datos ficticios</span>
+                        </header>
+
+                        <dl>
+                            <div>
+                                <dt>Titular</dt>
+                                <dd>Luis Mendoza</dd>
+                            </div>
+                            <div>
+                                <dt>Cuenta</dt>
+                                <dd>•••• 3028</dd>
+                            </div>
+                            <div>
+                                <dt>Fecha de corte</dt>
+                                <dd>25/11/2026</dd>
+                            </div>
+                        </dl>
+
+                        <p class="document-demo__total">
+                            <span>Saldo al cierre</span>
+                            <strong>S/ 1 240.00</strong>
+                        </p>
+                    </article>
+
+                    <p class="document-demo__note">
+                        Cada destinatario recibe un documento con sus propios datos,
+                        impreso o por correo electrónico.
+                    </p>
+                </fieldset>
+            </div>
+        </section>
+
+        <section class="section company" id="nosotros">
+            <div class="wrap split">
+                <div>
+                    <h2>Sobre Aleph</h2>
+                    <p>
+                        En Aleph Soluciones Gráficas ofrecemos servicios de impresión editorial,
+                        comercial y de data variable, así como el envío por correo electrónico
+                        de documentos personalizados.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Por qué elegir a Aleph</h3>
+                    <ul class="steps">
+                        <li>
+                            <div>
+                                <strong>Atención personalizada</strong>
+                                <p>
+                                    Trabajamos con tus equipos comerciales y de TI para adaptar
+                                    cada proyecto a tus requerimientos y entregar los documentos
+                                    dentro del plazo acordado.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Servicio 24/7</strong>
+                                <p>
+                                    Ofrecemos disponibilidad las 24 horas, los 7 días de la semana,
+                                    y propuestas económicas ajustadas a cada proyecto.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Impresión responsable</strong>
+                                <p>
+                                    Utilizamos papeles certificados FSC y tintas no tóxicas.
+                                    Contamos con procesos de recolección de materiales reciclables
+                                    y manejo de residuos.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section wrap" id="servicios">
+            <div class="intro">
+                <h2>Nuestros servicios</h2>
+            </div>
+
+            <div class="services">
+                <article class="card">
+                    <span class="icon" aria-hidden="true">▤</span>
+                    <h3>Impresión de libros</h3>
+                    <p>Soluciones de impresión para publicaciones editoriales e institucionales.</p>
+                    <details>
+                        <summary>Ver ejemplos</summary>
+                        <p>Libros, manuales y materiales educativos.</p>
+                    </details>
+                </article>
+
+                <article class="card">
+                    <span class="icon" aria-hidden="true">▥</span>
+                    <h3>Impresión de revistas</h3>
+                    <p>Producción de publicaciones periódicas y piezas editoriales.</p>
+                    <details>
+                        <summary>Ver ejemplos</summary>
+                        <p>Revistas, boletines y publicaciones internas.</p>
+                    </details>
+                </article>
+
+                <article class="card">
+                    <span class="icon" aria-hidden="true">▣</span>
+                    <h3>Impresión de tarjetas</h3>
+                    <p>Piezas gráficas para la presentación y comunicación de tu empresa.</p>
+                    <details>
+                        <summary>Ver ejemplos</summary>
+                        <p>Tarjetas de presentación, credenciales e invitaciones.</p>
+                    </details>
+                </article>
+
+                <article class="card">
+                    <span class="icon" aria-hidden="true">≡</span>
+                    <h3>Impresión de data variable</h3>
+                    <p>Documentos impresos con información que cambia para cada destinatario.</p>
+                    <details>
+                        <summary>Ver ejemplos</summary>
+                        <p>Recibos, estados de cuenta y cartas personalizadas.</p>
+                    </details>
+                </article>
+
+                <article class="card">
+                    <span class="icon" aria-hidden="true">✉</span>
+                    <h3>Envío de documentos por correo electrónico</h3>
+                    <p>Distribuimos documentos personalizados al correo de cada destinatario.</p>
+                    <details>
+                        <summary>Ver ejemplos</summary>
+                        <p>Recibos, estados de cuenta y otras comunicaciones personalizadas.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <section class="section company" id="clientes">
+            <div class="wrap">
+                <div class="intro">
+                    <h2>Nuestros clientes</h2>
+                </div>
+
+                <div class="clients">
+                    <div class="client"><img src="img/clientes/bbva.png" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/reniec.jpg" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Claro.jpg" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/movistar.png" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/quavii.png" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Contugas.jpg" alt="BBVA" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section machines" id="maquinas">
+            <div class="wrap">
+                <div class="intro">
+                    <h2>Nuestras máquinas</h2>
+                    <p>Equipos de impresión digital, acabado y preparación de envíos.</p>
+                </div>
+
+                <figure class="machine machine-featured">
+                    <div class="machine-photo">
+                        <img src="img/maquinas/ricoh-vc60000.png" alt="Impresora Ricoh VC60000 de bobina"
+                            loading="lazy">
+                    </div>
+                    <figcaption>
+                        <h3>Ricoh VC60000</h3>
+                        <p>Impresión inkjet a color en bobina.</p>
+                        <p><strong>60 000 páginas A4 por hora</strong></p>
+                    </figcaption>
+                </figure>
+
+                <h3 class="machine-group-title">Impresión</h3>
+                <div class="machine-grid">
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/xerox-baltoro-hf.jpg" alt="Impresora Xerox Baltoro HF"
+                                loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Xerox Baltoro HF</h4>
+                            <p>Impresión inkjet a color.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/ricoh-pro-c9200.jpg" alt="Impresora Ricoh Pro C9200" loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Ricoh Pro C9200</h4>
+                            <p>Impresión digital a color.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/xerox-primelink-color.png" alt="Impresora Xerox PrimeLink a color"
+                                loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Xerox PrimeLink a color</h4>
+                            <p>Impresión digital a color.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/xerox-primelink-monocromatica.jpeg"
+                                alt="Impresora Xerox PrimeLink monocromática" loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Xerox PrimeLink monocromática</h4>
+                            <p>Impresión digital en blanco y negro.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <h3 class="machine-group-title">Acabado y despacho</h3>
+                <div class="machine-grid">
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/ensobradora.jpg" alt="Equipo de ensobrado automático" loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Ensobradora automática</h4>
+                            <p>Procesa hasta 3 000 sobres por hora.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="machine">
+                        <div class="machine-photo">
+                            <img src="img/maquinas/guillotina.jpg" alt="Guillotina industrial de alta velocidad"
+                                loading="lazy">
+                        </div>
+                        <figcaption>
+                            <h4>Guillotina de alta velocidad</h4>
+                            <p>Corte de materiales impresos.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact wrap" id="contacto">
+            <div class="panel split">
+                <div>
+                    <h2>Contacto</h2>
+                    <p>Conversemos sobre tu próximo proyecto de impresión.</p>
+                    <a class="button whatsapp" id="whatsapp" data-number="" aria-disabled="true">Escribir por
+                        WhatsApp</a>
+                </div>
+
+                <dl class="contact-data">
+                    <div>
+                        <dt>Razón social</dt>
+                        <dd>Aleph Impresiones S.A.C.</dd>
+                    </div>
+                    <div>
+                        <dt>RUC</dt>
+                        <dd>20258078048</dd>
+                    </div>
+                    <div>
+                        <dt>Dirección</dt>
+                        <dd>Jr. Risso N.º 580, Lince, Lima</dd>
+                    </div>
+                    <div>
+                        <dt>Correo de ventas</dt>
+                        <dd>
+                            <a href="mailto:ventas@alephimpresiones.net">
+                                ventas@alephimpresiones.net
+                            </a>
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <span class="brand">Aleph Soluciones Gráficas</span>
+            <a href="#inicio">Volver al inicio</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
