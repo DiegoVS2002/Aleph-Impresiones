@@ -11,9 +11,11 @@
 <body>
     <header class="header">
         <div class="wrap bar">
-            <a class="brand" href="#inicio">
+            <a class="brand brand-pair" aria-label="Aleph y TDI, inicio" href="#inicio">
                 <img class="aleph-logo" width="472" height="162" alt="Aleph Soluciones Gráficas"
                     src="img/logo-aleph2.png.jpeg">
+                <span class="brand-divider" aria-hidden="true"></span>
+                <img class="tdi-logo" src="img/tdi-logo.webp" width="202" height="135" alt="Tech and Digital Innovation S.A.C.">
             </a>
 
             <button type="button" class="menu" aria-expanded="false" aria-controls="nav">
@@ -22,10 +24,10 @@
 
             <nav class="nav" id="nav" aria-label="Navegación principal">
                 <a href="#inicio">Inicio</a>
-                <a href="#nosotros">Nosotros</a>
+                <a href="nosotros.html">Nosotros</a>
                 <a href="#servicios">Servicios</a>
                 <a href="#clientes">Clientes</a>
-                <a href="#maquinas">Maquinaria</a>
+                <a href="maquinaria.html">Maquinaria</a>
                 <a class="button contact-button" href="#contacto">Contacto</a>
             </nav>
         </div>
@@ -36,284 +38,209 @@
             <div class="wrap hero-grid">
                 <div>
                     <p class="eyebrow">Bienvenidos a Aleph</p>
-                    <h1>Impresión gráfica y data variable</h1>
+                    <h1>Imprimimos ideas,<br><em>conectamos personas.</em></h1>
                     <p>
-                        Imprimimos libros, revistas, tarjetas y documentos de data variable con tecnología inkjet de alta producción.
+                        Imprimimos libros, revistas, tarjetas y documentos de data variable con tecnología inkjet de
+                        alta producción.
                     </p>
                     <div class="actions">
                         <a href="#servicios" class="button">Ver servicios</a>
-                        <a href="#nosotros" class="button alt">Conocer Aleph</a>
+                        <a href="nosotros.html" class="button alt">Conocer Aleph</a>
                     </div>
                 </div>
 
                 <figure class="photo photo--press">
                     <img src="img/portada-xerox.jpeg" width="1259" height="724"
-                        alt="Prensa industrial Xerox instalada en la planta de impresión"
-                        fetchpriority="high">
+                        alt="Prensa industrial Xerox instalada en la planta de impresión" fetchpriority="high">
                     <figcaption>Impresión inkjet de alta producción</figcaption>
                 </figure>
             </div>
         </section>
 
-        <section class="section company" id="nosotros">
-            <div class="wrap split">
-                <div>
-                    <h2>Sobre Aleph</h2>
-                    <p>
-                        En Aleph Soluciones Gráficas ofrecemos servicios de impresión editorial,
-                        comercial y de data variable, así como el envío por correo electrónico
-                        de documentos personalizados.
-                    </p>
-                </div>
 
-                <div>
-                    <h3>Por qué elegir a Aleph</h3>
-                    <ul class="steps">
-                        <li>
-                            <div>
-                                <strong>Atención personalizada</strong>
-                                <p>
-                                    Trabajamos con tus equipos comerciales y de TI para adaptar
-                                    cada proyecto a tus requerimientos y entregar los documentos
-                                    dentro del plazo acordado.
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <div>
-                                <strong>Servicio 24/7</strong>
-                                <p>
-                                    Ofrecemos disponibilidad las 24 horas, los 7 días de la semana,
-                                    y propuestas económicas ajustadas a cada proyecto.
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <div>
-                                <strong>Impresión responsable</strong>
-                                <p>
-                                    Buscamos optimizar el uso de recursos en la producción. Utilizamos papeles certificados FSC y tintas no tóxicas.
-                                    Contamos con procesos de recolección de materiales reciclables
-                                    y manejo de residuos.
-                                </p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
 
         <section class="section wrap" id="servicios">
-            <div class="intro">
+            <div class="intro rail-heading">
                 <h2>Nuestros servicios</h2>
+                <div class="rail-controls" aria-label="Desplazar servicios">
+                    <button type="button" data-rail="servicios" data-step="-1"
+                        aria-label="Ver servicios anteriores">‹</button>
+                    <button type="button" data-rail="servicios" data-step="1" aria-label="Ver más servicios">›</button>
+                </div>
             </div>
 
-            <div class="services">
-                <article class="card">
-                    <div class="service-art" aria-hidden="true">
-                        <svg viewBox="0 0 160 120" focusable="false">
-                            <path d="M22 31Q49 21 80 38Q111 21 138 31V91Q107 84 80 102Q53 84 22 91Z" fill="currentColor"/>
-                            <path d="M30 27Q57 24 80 39Q103 24 130 27V82Q104 79 80 94Q56 79 30 82Z" fill="#fff"/>
-                            <path d="M80 40v52M40 48q15-2 29 6m-29 6q15-2 29 6m22-12q14-8 29-6m-29 18q14-8 29-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Impresión de libros</h3>
-                    <p>Soluciones de impresión para publicaciones editoriales e institucionales.</p>
-                    <details>
-                        <summary>Ver ejemplos</summary>
-                        <p>Libros, manuales y materiales educativos.</p>
-                    </details>
+            <div class="services scroll-rail" id="rail-servicios" tabindex="0" role="region" aria-label="Servicios">
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-libros" aria-haspopup="dialog">
+                        <img src="img/servicios/libros.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de libros</strong>
+                            <span>Soluciones de impresión para publicaciones editoriales e institucionales.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
                 </article>
 
-                <article class="card">
-                    <div class="service-art" aria-hidden="true">
-                        <svg viewBox="0 0 160 120" focusable="false">
-                            <rect x="51" y="22" width="66" height="83" rx="6" fill="#515b97" transform="rotate(12 84 64)"/>
-                            <rect x="42" y="20" width="66" height="83" rx="6" fill="#fff" stroke="currentColor" stroke-width="3" transform="rotate(-10 75 62)"/>
-                            <g transform="rotate(-10 75 62)"><path d="M51 34h38M51 82h46m-46 8h31" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="51" y="44" width="48" height="29" rx="4" fill="currentColor"/><path d="m54 69 13-13 9 8 8-6 12 11" fill="none" stroke="#fff" stroke-width="3"/></g>
-                        </svg>
-                    </div>
-                    <h3>Impresión de revistas</h3>
-                    <p>Producción de publicaciones periódicas y piezas editoriales.</p>
-                    <details>
-                        <summary>Ver ejemplos</summary>
-                        <p>Revistas, boletines y publicaciones internas.</p>
-                    </details>
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-revistas" aria-haspopup="dialog">
+                        <img src="img/servicios/revistas.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de revistas</strong>
+                            <span>Producción de publicaciones periódicas y piezas editoriales.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
                 </article>
 
-                <article class="card">
-                    <div class="service-art" aria-hidden="true">
-                        <svg viewBox="0 0 160 120" focusable="false">
-                            <rect x="32" y="33" width="94" height="57" rx="8" fill="currentColor" transform="rotate(-12 79 61)"/>
-                            <rect x="43" y="44" width="94" height="57" rx="8" fill="#fff" stroke="currentColor" stroke-width="3" transform="rotate(9 90 72)"/>
-                            <g transform="rotate(9 90 72)"><circle cx="65" cy="70" r="9" fill="#f4b733"/><path d="M84 66h38m-38 11h26" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g>
-                        </svg>
-                    </div>
-                    <h3>Impresión de tarjetas</h3>
-                    <p>Piezas gráficas para la presentación y comunicación de tu empresa.</p>
-                    <details>
-                        <summary>Ver ejemplos</summary>
-                        <p>Tarjetas de presentación, credenciales e invitaciones.</p>
-                    </details>
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-tarjetas" aria-haspopup="dialog">
+                        <img src="img/servicios/tarjetas.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de tarjetas</strong>
+                            <span>Piezas gráficas para la presentación y comunicación de tu empresa.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
                 </article>
 
-                <article class="card">
-                    <div class="service-art" aria-hidden="true">
-                        <svg viewBox="0 0 160 120" focusable="false">
-                            <rect x="38" y="25" width="61" height="78" rx="7" fill="#365633"/>
-                            <rect x="61" y="17" width="61" height="82" rx="7" fill="#fff" stroke="currentColor" stroke-width="3"/>
-                            <circle cx="80" cy="40" r="7" fill="#80b44c"/><path d="M71 56q9-14 18 0z" fill="#80b44c"/>
-                            <path d="M95 40h16M72 69h39M72 80h29" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-                            <circle cx="120" cy="88" r="13" fill="#80b44c"/><path d="m114 88 4 4 7-8" fill="none" stroke="#18331d" stroke-width="3" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Impresión de data variable</h3>
-                    <p>Documentos impresos con información que cambia para cada destinatario.</p>
-                    <details>
-                        <summary>Ver ejemplos</summary>
-                        <p>Recibos, estados de cuenta y cartas personalizadas.</p>
-                    </details>
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-data-variable"
+                        aria-haspopup="dialog">
+                        <img src="img/servicios/data-variable.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de data variable</strong>
+                            <span>Documentos impresos con información que cambia para cada destinatario.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
                 </article>
 
-                <article class="card">
-                    <div class="service-art" aria-hidden="true">
-                        <svg viewBox="0 0 160 120" focusable="false">
-                            <rect x="44" y="22" width="60" height="61" rx="6" fill="#fff" stroke="#515b97" stroke-width="2" transform="rotate(-9 74 52)"/>
-                            <rect x="61" y="20" width="53" height="66" rx="6" fill="#fff" stroke="#515b97" stroke-width="2" transform="rotate(9 87 53)"/>
-                            <path d="M72 34h25" stroke="#ed8144" stroke-width="5" stroke-linecap="round"/>
-                            <path d="M70 45h32M70 54h28" stroke="#b7c2dc" stroke-width="4" stroke-linecap="round"/>
-                            <rect x="29" y="59" width="98" height="46" rx="9" fill="#444d86"/>
-                            <path d="m33 64 45 27 45-27" fill="none" stroke="#aeb9e2" stroke-width="3" stroke-linecap="round"/>
-                            <circle cx="125" cy="34" r="14" fill="#ed8144"/><path d="m117 34 15-6-6 14-3-6z" fill="#fff"/>
-                        </svg>
-                    </div>
-                    <h3>Servicio de mensajería digital</h3>
-                    <p>Envío de documentos personalizados al correo de cada destinatario.</p>
-                    <details>
-                        <summary>Ver ejemplos</summary>
-                        <p>Recibos, estados de cuenta y otras comunicaciones personalizadas.</p>
-                    </details>
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-mensajeria"
+                        aria-haspopup="dialog">
+                        <img src="img/servicios/mensajeria.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Servicio de mensajería digital</strong>
+                            <span>Envío de documentos personalizados al correo de cada destinatario.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
                 </article>
             </div>
         </section>
 
         <section class="section company" id="clientes">
             <div class="wrap">
-                <div class="intro">
+                <div class="intro rail-heading">
                     <h2>Nuestros clientes</h2>
-                </div>
-
-                <div class="clients">
-                    <div class="client"><img src="img/clientes/bbva.png" alt="BBVA" loading="lazy"></div>
-                    <div class="client"><img src="img/clientes/reniec.jpg" alt="BBVA" loading="lazy"></div>
-                    <div class="client"><img src="img/clientes/Claro.jpg" alt="BBVA" loading="lazy"></div>
-                    <div class="client"><img src="img/clientes/movistar.png" alt="BBVA" loading="lazy"></div>
-                    <div class="client"><img src="img/clientes/quavii.png" alt="BBVA" loading="lazy"></div>
-                    <div class="client"><img src="img/clientes/Contugas.jpg" alt="BBVA" loading="lazy"></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section machines" id="maquinas">
-            <div class="wrap">
-                <div class="intro">
-                    <h2>Nuestras máquinas</h2>
-                    <p>Tecnología de inyección de tinta para imprimir grandes volúmenes, y equipos de acabado y preparación de envíos.</p>
-                </div>
-
-                <figure class="machine machine-featured">
-                    <div class="machine-photo">
-                        <img src="img/maquinas/ricoh-vc60000.png" alt="Impresora Ricoh VC60000 de bobina"
-                            loading="lazy">
+                    <div class="rail-controls" aria-label="Desplazar clientes">
+                        <button type="button" data-rail="clientes" data-step="-1"
+                            aria-label="Ver clientes anteriores">‹</button>
+                        <button type="button" data-rail="clientes" data-step="1"
+                            aria-label="Ver más clientes">›</button>
                     </div>
-                    <figcaption>
-                        <h3>Ricoh VC60000</h3>
-                        <p>Impresión inkjet a color en bobina.</p>
-                        <p><strong>60 000 páginas A4 por hora</strong></p>
-                    </figcaption>
-                </figure>
-
-                <h3 class="machine-group-title">Impresión</h3>
-                <div class="machine-grid">
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/xerox-baltoro-hf.jpg" alt="Impresora Xerox Baltoro HF"
-                                loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Xerox Baltoro HF</h4>
-                            <p>Impresión inkjet a color.</p>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/ricoh-pro-c9200.jpg" alt="Impresora Ricoh Pro C9200" loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Ricoh Pro C9200</h4>
-                            <p>Impresión digital a color.</p>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/xerox-primelink-color.png" alt="Impresora Xerox PrimeLink a color"
-                                loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Xerox PrimeLink a color</h4>
-                            <p>Impresión digital a color.</p>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/xerox-primelink-monocromatica.jpeg"
-                                alt="Impresora Xerox PrimeLink monocromática" loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Xerox PrimeLink monocromática</h4>
-                            <p>Impresión digital en blanco y negro.</p>
-                        </figcaption>
-                    </figure>
                 </div>
 
-                <h3 class="machine-group-title">Acabado y despacho</h3>
-                <div class="machine-grid">
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/ensobradora.jpg" alt="Equipo de ensobrado automático" loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Ensobradora automática</h4>
-                            <p>Procesa hasta 3 000 sobres por hora.</p>
-                        </figcaption>
-                    </figure>
-
-                    <figure class="machine">
-                        <div class="machine-photo">
-                            <img src="img/maquinas/guillotina.jpg" alt="Guillotina industrial de alta velocidad"
-                                loading="lazy">
-                        </div>
-                        <figcaption>
-                            <h4>Guillotina de alta velocidad</h4>
-                            <p>Corte de materiales impresos.</p>
-                        </figcaption>
-                    </figure>
+                <div class="clients scroll-rail" id="rail-clientes" tabindex="0" role="region" aria-label="Clientes">
+                    <div class="client"><img src="img/clientes/bbva.png" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/reniec.jpg" alt="RENIEC" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Claro.jpg" alt="Claro" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/movistar.png" alt="Movistar" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/quavii.png" alt="Quavii" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Contugas.jpg" alt="Contugas" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Comas.png" alt="Comas" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Pueblo Libre.png" alt="Pueblo Libre" loading="lazy">
+                    </div>
+                    <div class="client"><img src="img/clientes/La Molina.jpg" alt="La Molina" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Surco.jpg" alt="Surco" loading="lazy"></div>
                 </div>
             </div>
         </section>
 
-        <section class="contact wrap" id="contacto">
-            <div class="panel split">
+    </main>
+
+    <dialog class="service-dialog" id="detalle-libros" aria-labelledby="titulo-libros">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/libros.webp" alt="Libros impresos y encuadernados" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-libros">Impresión de libros</h2>
+            <p>Soluciones de impresión para publicaciones editoriales e institucionales.</p>
+            <h3>Ejemplos</h3>
+            <p>Libros, manuales y materiales educativos.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20libros&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20libros.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-revistas" aria-labelledby="titulo-revistas">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/revistas.webp" alt="Revistas y catálogos impresos" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-revistas">Impresión de revistas</h2>
+            <p>Producción de publicaciones periódicas y piezas editoriales.</p>
+            <h3>Ejemplos</h3>
+            <p>Revistas, boletines y publicaciones internas.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20revistas&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20revistas.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-tarjetas" aria-labelledby="titulo-tarjetas">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/tarjetas.webp" alt="Tarjetas impresas" width="512" height="384" loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-tarjetas">Impresión de tarjetas</h2>
+            <p>Piezas gráficas para la presentación y comunicación de tu empresa.</p>
+            <h3>Ejemplos</h3>
+            <p>Tarjetas de presentación, credenciales e invitaciones.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20tarjetas&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20tarjetas.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-data-variable" aria-labelledby="titulo-data-variable">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/data-variable.webp" alt="Documentos impresos con datos variables" width="512"
+            height="384" loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-data-variable">Impresión de data variable</h2>
+            <p>Documentos impresos con información que cambia para cada destinatario.</p>
+            <h3>Ejemplos</h3>
+            <p>Recibos, estados de cuenta y cartas personalizadas.</p>
+            <p><a href="nosotros.html#flujo-data-variable">Ver el proceso de data variable</a></p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20data%20variable&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20data%20variable.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-mensajeria" aria-labelledby="titulo-mensajeria">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/mensajeria.webp" alt="Documentos y correo electrónico" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-mensajeria">Servicio de mensajería digital</h2>
+            <p>Envío de documentos personalizados al correo de cada destinatario.</p>
+            <h3>Ejemplos</h3>
+            <p>Recibos, estados de cuenta y otras comunicaciones personalizadas.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20servicio%20de%20mensajer%C3%ADa%20digital&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20servicio%20de%20mensajer%C3%ADa%20digital.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%20de%20env%C3%ADos%3A%20%0D%0ATipo%20de%20documento%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <footer class="footer site-footer" id="contacto">
+        <div class="wrap">
+            <div class="footer-columns">
                 <div>
                     <h2>Contacto</h2>
-                    <p>Conversemos sobre tu próximo proyecto de impresión.</p>
-                    <a class="button whatsapp" id="whatsapp" data-number="" aria-disabled="true">Escribir por
-                        WhatsApp</a>
+                    <p>Aleph Soluciones Gráficas</p>
                 </div>
-
+                <nav aria-label="Enlaces del pie de página">
+                    <a href="#inicio">Inicio</a><a href="nosotros.html">Nosotros</a>
+                    <a href="#servicios">Servicios</a><a href="#clientes">Clientes</a>
+                    <a href="maquinaria.html">Maquinaria</a>
+                </nav>
                 <dl class="contact-data">
                     <div>
                         <dt>Razón social</dt>
@@ -328,6 +255,10 @@
                         <dd>Jr. Risso N.º 580, Lince, Lima</dd>
                     </div>
                     <div>
+                        <dt>Teléfono de contacto</dt>
+                        <dd>999 999 999</dd>
+                    </div>
+                    <div>
                         <dt>Correo de ventas</dt>
                         <dd>
                             <a href="mailto:ventas@alephimpresiones.net">
@@ -337,15 +268,25 @@
                     </div>
                 </dl>
             </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap">
-            <span class="brand">Aleph Soluciones Gráficas</span>
-            <a href="#inicio">Volver al inicio</a>
+            <section class="iso-section" aria-label="Nuestras Certificaciones">
+                <h3>Nuestras Certificaciones</h3>
+                <ul class="iso-list">
+                    <li><img src="img/iso/ISO 9001.avif" alt="ISO 9001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 14001.png" alt="ISO 14001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 37001.avif" alt="ISO 37001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 45001.png" alt="ISO 45001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 27001.webp" alt="ISO/IEC 27001" loading="lazy"></li>
+                </ul>
+            </section>
         </div>
     </footer>
+    <a class="button whatsapp" id="whatsapp" data-number="" aria-disabled="true"><span class="whatsapp-mark"
+            aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.5 11.8a8.5 8.5 0 0 1-12.8 7.4L4 20.2l1-3.6a8.5 8.5 0 1 1 15.5-4.8Z" />
+                <path
+                    d="M9 8.5c-.4-.7-1.4.2-1.3 1.2.4 2.4 2.6 4.6 5 5.4 1 .3 2 .1 2.5-.8l-2.1-1.3-.8.8c-1.4-.6-2.2-1.4-2.9-2.8l.7-.7Z" />
+            </svg></span></a>
 
     <script src="js/main.js" defer></script>
 </body>
